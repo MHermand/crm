@@ -1,0 +1,23 @@
+# dépendances
+node_modules/
+
+# build Next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# base locale (PGlite) — vos données, jamais dans le dépôt
+data/
+
+# secrets
+.env
+.env.local
+.env*.local
+
+# système
+.DS_Store
+npm-debug.log*
+
+# réglages locaux de Claude Code
+.claude/
